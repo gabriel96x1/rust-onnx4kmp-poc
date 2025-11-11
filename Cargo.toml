@@ -1,0 +1,10 @@
+[package]
+name = "rust-onnx4kmp-poc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndarray = "0.16.1"
+ort = "2.0.0-rc.10"
+tokenizers = "0.22.1"
+
